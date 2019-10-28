@@ -16,6 +16,7 @@
 Stretnutie opäť prebiehalo na internátoch v študovni.
 
 2. Prejdenie si katalógu požiadaviek a jeho úpravy
+
 Spoločne sme si prešli katalóg požiadaviek spolu s poznámkami so stretnutia a upravil sme ho. 
 
 3. Rozdelenie úloh
