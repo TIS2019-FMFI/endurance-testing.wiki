@@ -1,6 +1,6 @@
 # Endurance testing 
 
-**Popis:** Databáza testov životnosti pre 
+**Popis:** Databáza testov životnosti 
 
 **Zadávateľ:** BOGE Elastmetall Slovakia, a.s.
 
