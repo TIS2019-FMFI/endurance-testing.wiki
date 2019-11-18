@@ -1,6 +1,6 @@
 # Zápisnica stretnutia tímu
 
-**dátum:** 07.10.2019
+**dátum:** 07.11.2019
 
 **čas:** 15:00
 
