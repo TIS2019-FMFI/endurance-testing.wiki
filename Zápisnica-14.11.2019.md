@@ -17,7 +17,7 @@ Stretnutie prebiehalo na internátoch v študovni
 
 2. Diskutovanie o vývoji
 
-Na stretnutí sme diskutovali o vývoji apélikácie, o prepojení s databázov a uloženými súbormi na serveri zadávateľa.
+Na stretnutí sme diskutovali o vývoji aplikácie, o prepojení s databázou a uloženými súbormi na serveri zadávateľa.
 
 Na záver sme si stanovili ciele na najbližšie dni a naplánovali stretnutie na budúci týždeň.
 
