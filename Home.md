@@ -10,3 +10,4 @@
 * [Zápisnica 25.10.2019](https://github.com/TIS2019-FMFI/endurance-testing/wiki/Z%C3%A1pisnica-25.10.2019)
 * [Zápisnica 07.11.2019](https://github.com/TIS2019-FMFI/endurance-testing/wiki/Z%C3%A1pisnica-07.11.2019)
 * [Zápisnica 14.11.2019](https://github.com/TIS2019-FMFI/endurance-testing/wiki/Z%C3%A1pisnica-14.11.2019)
+* [Zápisnica 20.11.2019](https://github.com/TIS2019-FMFI/endurance-testing/wiki/Z%C3%A1pisnica-20.11.2019)
