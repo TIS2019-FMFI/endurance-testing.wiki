@@ -7,8 +7,11 @@
 **prítomní:** Tomáš Kosec, Filip Eliaš, Maroš Malý, Juraj Melišík
 
 ## Agenda
+
 Komunikácia so zadávateľom
+
 Prediskutovanie UML diagramov
+
 Stanovenie si plánu na najbližšie dni 
 
 ## Výsledky stretnutia
