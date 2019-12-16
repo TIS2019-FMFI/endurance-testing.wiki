@@ -22,6 +22,9 @@ Na úvod prebiehala diskusia o implementácii, čo ešte treba dorobiť a ako k 
 Na záver sme si stanovili ciele na najbližšie dni a naplánovali stretnutie na budúci týždeň.
 
 Filip Eliaš: vysvetlivky ku komponent diagramu
+
 Juraj Melišík: vytvorenie návrhu
+
 Maroš Malý: návrh GUI (swing)
+
 Tomáš Kosec: parser Excelu (načítanie dát z Excelu)
