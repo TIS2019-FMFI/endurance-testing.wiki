@@ -21,7 +21,7 @@ Na úvod prebiehala diskusia o ďalšom postupe, ako sa bude postupovať cez svi
 
 Na záver sme si stanovili ciele na najbližšie dni a naplánovali stretnutie na budúci týždeň.
 
-Filip Eliaš: vysvetlivky ku komponent diagramu
+Filip Eliaš: prepojenir servera, databazy a projektu
 
 Juraj Melišík: vytvorenie návrhu
 
