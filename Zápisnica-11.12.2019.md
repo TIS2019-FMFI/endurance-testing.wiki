@@ -25,6 +25,6 @@ Filip Eliaš: prepojenir servera, databazy a projektu
 
 Juraj Melišík: vytvorenie návrhu
 
-Maroš Malý: návrh GUI (swing)
+Maroš Malý: návrh GUI (swing), tvorba testovacích scenárov
 
-Tomáš Kosec: parser Excelu (načítanie dát z Excelu)
+Tomáš Kosec: parser Excelu (načítanie dát z Excelu), tvorba testovacích scenárov 
